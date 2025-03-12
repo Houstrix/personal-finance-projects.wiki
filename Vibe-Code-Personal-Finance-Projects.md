@@ -2,6 +2,8 @@ Welcome to the personal-finance-projects wiki!
 
 Why: There's a lot of basic personal financial monitoring and analysis that I would like to do on a regular basis and I'm sensitive to sharing data with third party apps. From what I see with my friends and myself, many of us use spreadsheets with manual data input to do this. My goal with these projects is to create automated ways to do this without having to share my PII or passwords with a third party. 
 
+Objective: This initial script takes pdf credit card statements and pulls the transaction data and categorizes the transactions. The output is in csv, which makes the data much easier to analyze.
+
 Process: 
 A little context about me - I have not coded or taken any coding classes. I used Claude to show me how to set up a simple environment to run scripts and then had Claude script for me. 
 
